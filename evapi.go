@@ -131,6 +131,10 @@ func (service emailVerifierServiceOp) Get(
 		}
 	}
 
+	if respErr := checkResponse(resp.Response); respErr != nil {
+		return nil, resp, respErr
+	}
+
 	return &evapiResp.EvapiResponse, resp, nil
 }
 
