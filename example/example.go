@@ -21,7 +21,7 @@ func GetData(apikey string) {
 
 	if err != nil {
 		// Handle error message returned by server
-		var apiErr *emailverifier.ErrorMessage
+		var apiErr emailverifier.ErrorMessage
 		if errors.As(err, &apiErr) {
 			log.Println(apiErr.Message)
 		}

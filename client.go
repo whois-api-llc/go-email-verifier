@@ -12,7 +12,7 @@ import (
 )
 
 const (
-	libraryVersion = "1.1.1"
+	libraryVersion = "1.1.2"
 	userAgent      = "go-email-verifier/" + libraryVersion
 	mediaType      = "application/json"
 )
